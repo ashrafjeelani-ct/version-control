@@ -1,1 +1,1 @@
-this is first file with version 1
+this is first file with version 1.0.0
